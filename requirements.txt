@@ -33,6 +33,7 @@ debugpy @ file:///home/conda/feedstock_root/build_artifacts/debugpy_162017854507
 decorator @ file:///home/conda/feedstock_root/build_artifacts/decorator_1621187651333/work
 defusedxml @ file:///home/conda/feedstock_root/build_artifacts/defusedxml_1615232257335/work
 docopt==0.6.2
+dotenv==0.9.9
 en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.2.0/en_core_web_sm-3.2.0-py3-none-any.whl
 entrypoints @ file:///home/conda/feedstock_root/build_artifacts/entrypoints_1605121927639/work/dist/entrypoints-0.3-py2.py3-none-any.whl
 et-xmlfile==1.1.0
@@ -150,6 +151,7 @@ pyrsistent @ file:///home/conda/feedstock_root/build_artifacts/pyrsistent_161014
 PySocks @ file:///home/conda/feedstock_root/build_artifacts/pysocks_1610291451001/work
 pyspark @ file:///home/conda/feedstock_root/build_artifacts/pyspark_1613981833238/work
 python-dateutil==2.8.1
+python-dotenv==1.2.1
 python-editor==1.0.4
 python-json-logger @ file:///home/conda/feedstock_root/build_artifacts/python-json-logger_1602545356084/work
 pytz @ file:///home/conda/feedstock_root/build_artifacts/pytz_1612179539967/work
